@@ -1,0 +1,53 @@
+{
+  "pack_id": "competition_math_mixed_001",
+  "items": [
+    {
+      "qid": "cm1",
+      "q": "How many ordered pairs (a,b) of positive integers satisfy gcd(a,b)=6 and lcm(a,b)=180?",
+      "choices": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "answer_index": 1,
+      "explanation": "Let a=6m, b=6n with gcd(m,n)=1; then lcm(a,b)=6mn=180 so mn=30. 30=2*3*5 has 3 distinct primes; each must go wholly to m or n, giving 2^3=8 ordered pairs. Fact: If gcd(a,b)=g with a=gm, b=gn and gcd(m,n)=1, then lcm(a,b)=gmn."
+    },
+    {
+      "qid": "cm2",
+      "q": "What is the remainder when 7^2025 is divided by 100?",
+      "choices": [
+        "43",
+        "7",
+        "49",
+        "87"
+      ],
+      "answer_index": 1,
+      "explanation": "7^4=2401≡1 (mod 100). Since 2025=4*506+1, 7^2025≡7 (mod 100). Fact: If a^k≡1 (mod m), then a^{qk+r}≡a^r (mod m)."
+    },
+    {
+      "qid": "cm3",
+      "q": "Triangle ABC has side lengths 13, 14, and 15. What is its area?",
+      "choices": [
+        "70",
+        "78",
+        "84",
+        "90"
+      ],
+      "answer_index": 2,
+      "explanation": "Heron's formula: s=(13+14+15)/2=21; area=sqrt(s(s-13)(s-14)(s-15))=sqrt(21*8*7*6)=84. Fact: Heron's area formula is A=sqrt(s(s-a)(s-b)(s-c))."
+    },
+    {
+      "qid": "cm4",
+      "q": "How many integer solutions (x1,x2,x3,x4,x5) satisfy x1+x2+x3+x4+x5=20 with each xi >= 2?",
+      "choices": [
+        "2002",
+        "1001",
+        "3003",
+        "5005"
+      ],
+      "answer_index": 1,
+      "explanation": "Let yi=xi-2>=0; then y1+...+y5=10 has C(10+5-1,5-1)=C(14,4)=1001 solutions. Fact: Stars and bars: nonnegative solutions to y1+...+yk=n count is C(n+k-1,k-1)."
+    }
+  ]
+}
